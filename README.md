@@ -56,6 +56,11 @@ java -jar Kitty.jar
 Originally **a school project**. Now? A piece of my portfolio.
 If you vibe with chaotic wholesome energy – this is your jam.
 
+## 📜 License
+
+This project is licensed under a custom license based on Creative Commons.
+🛠️ License code: CC BY-NC-ND 4.0 + Academic Use Restriction
+
 ## 👤 Author
 🗿 Made by the paws of Aleksandra Kenig (aka [yourpunk](https://github.com/yourpunk)). ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
